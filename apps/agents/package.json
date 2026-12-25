@@ -1,0 +1,14 @@
+{
+  "name": "growads-painel-agents",
+  "version": "0.1.0",
+  "description": "GrowAds Painel: API e agentes (FastAPI + LangGraph)",
+  "private": true,
+  "scripts": {
+    "dev": "cd src && ../.venv/bin/python -m uvicorn main:app --reload --host 127.0.0.1 --port 4632",
+    "test": ".venv/bin/python -m pytest tests -q",
+    "lint": ".venv/bin/ruff check src tests"
+  },
+  "engines": {
+    "python": ">=3.12"
+  }
+}

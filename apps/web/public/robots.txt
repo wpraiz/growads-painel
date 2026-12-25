@@ -1,0 +1,3 @@
+# Painel privado: nada daqui é para indexar.
+User-agent: *
+Disallow: /

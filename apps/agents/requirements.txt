@@ -1,0 +1,33 @@
+# GrowAds Painel, API. Python 3.12.
+# Versões exatas em requirements.lock (uv pip compile).
+
+# API
+fastapi>=0.121
+uvicorn[standard]>=0.34
+pydantic>=2.10
+pydantic-settings>=2.6
+python-dotenv>=1.0
+limits>=5.0
+
+# Agentes
+langgraph>=1.0
+
+# Banco (SQLite por padrão; PostgreSQL com asyncpg e pgvector)
+sqlalchemy[asyncio]>=2.0
+aiosqlite>=0.20
+asyncpg>=0.30
+pgvector>=0.3
+
+# Segurança
+cryptography>=42
+
+# Acesso HTTP (a proteção contra endereço interno usa o httpcore)
+httpx>=0.28,<0.29
+httpcore>=1.0,<2
+
+# Opcionais: só são chamados quando configurados
+google-genai>=1.0
+firebase-admin>=6.5
+mercadopago>=2.2
+posthog>=3.0
+apify-client>=1.7

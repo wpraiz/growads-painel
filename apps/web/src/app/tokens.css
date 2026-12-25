@@ -1,0 +1,91 @@
+/* GrowAds Painel: todos os tokens de cor, tipo e forma ficam neste arquivo.
+   Família visual do GrowAds: fundo quase preto esverdeado, um só verde de ação e
+   mono nos detalhes. Tema escuro único, com contraste AA sobre --ga-bg e --ga-panel. */
+
+:root {
+  color-scheme: dark;
+
+  /* ─── Base ─── */
+  --ga-bg: #0B0F0D;
+  --ga-panel: #111614;
+  --ga-panel-2: #171D1A;
+  --ga-line: #26302B;
+  --ga-line-field: #5C6B63; /* borda de campo: 3:1 sobre o fundo */
+  --ga-ink: #D6DED9;
+  --ga-ink-2: #B4BFB9;
+  --ga-mute: #8A968F;
+  --ga-green: #4ADE80;
+  --ga-green-hover: #7BE9A4;
+  --ga-on-green: #052E16;
+  --ga-red: #F7768E;
+  --ga-amber: #E5C07B;
+  --ga-blue: #8CC4EC;
+
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-title: var(--font-archivo), var(--font-body);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* ─── Nomes usados pelas telas ─── */
+  --bg-deep: var(--ga-bg);
+  --bg-surface: var(--ga-panel);
+  --bg-elevated: var(--ga-panel-2);
+  --bg-muted: #1F2723;
+
+  --brand-primary: var(--ga-green);
+  --brand-primary-hover: var(--ga-green-hover);
+  --brand-primary-light: rgba(74, 222, 128, 0.14);
+  --brand-primary-subtle: rgba(74, 222, 128, 0.07);
+  --brand-accent: var(--ga-green);
+  --brand-accent-hover: var(--ga-green-hover);
+  --brand-focus-ring: rgba(74, 222, 128, 0.35);
+  --on-brand: var(--ga-on-green);
+
+  --text-primary: var(--ga-ink);
+  --text-secondary: var(--ga-ink-2);
+  --text-muted: var(--ga-mute);
+  --text-tertiary: var(--ga-mute);
+
+  --border-default: var(--ga-line);
+  --border-subtle: #1C241F;
+  --border-strong: #3A463F;
+
+  --success: var(--ga-green);
+  --success-bg: rgba(74, 222, 128, 0.1);
+  --error: var(--ga-red);
+  --error-bg: rgba(247, 118, 142, 0.1);
+  --warning: var(--ga-amber);
+  --warning-bg: rgba(229, 192, 123, 0.1);
+  --info: var(--ga-blue);
+  --info-bg: rgba(140, 196, 236, 0.1);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 24px 60px rgba(0, 0, 0, 0.6);
+
+  --radius: 0.5rem;
+  --radius-sm: 0.375rem;
+  --radius-lg: 0.75rem;
+
+  --scrollbar-thumb: #26302B;
+  --scrollbar-hover: #3A463F;
+}
+
+/* Classes de cor do Tailwind usadas nas telas apontam para a mesma família. */
+@theme {
+  --color-indigo-400: #7BE9A4;
+  --color-indigo-500: #4ADE80;
+  --color-indigo-600: #4ADE80;
+  --color-purple-400: #7BE9A4;
+  --color-purple-500: #4ADE80;
+  --color-violet-400: #7BE9A4;
+  --color-violet-500: #4ADE80;
+  --color-emerald-300: #A7F3C5;
+  --color-emerald-400: #4ADE80;
+  --color-emerald-500: #4ADE80;
+  --color-amber-400: #E5C07B;
+  --color-amber-500: #E5C07B;
+  --color-red-400: #F7768E;
+  --color-red-500: #F7768E;
+  --color-blue-400: #8CC4EC;
+}
